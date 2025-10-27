@@ -1,0 +1,4 @@
+capture files:task5.pcap,task_5.pcap
+Duration:1 min
+interface:eth0
+traffic type:web browsing
